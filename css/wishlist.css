@@ -1,0 +1,33 @@
+/* ============================================================
+   WISHLIST PAGE
+   ============================================================ */
+.wishlist-section { padding: 48px 0 100px; }
+.wishlist-toolbar {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 32px;
+  font-size: 0.88rem; color: var(--text-muted);
+}
+.wishlist-empty {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 16px; padding: 80px 20px; text-align: center;
+}
+.empty-heart { font-size: 5rem; color: var(--text-faint); line-height: 1; }
+.wishlist-empty h2 { font-size: 1.8rem; color: var(--text); }
+.wishlist-empty p { color: var(--text-muted); max-width: 360px; }
+
+/* Wishlist card override — show remove button always */
+.wishlist-card .product-card-actions { opacity: 1; transform: translateX(0); }
+
+.nav-icon-btn {
+  width: 38px; height: 38px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-muted); cursor: pointer;
+  transition: var(--transition); background: transparent;
+}
+.nav-icon-btn:hover, .nav-icon-btn.active-page {
+  border-color: var(--accent); color: var(--accent);
+  background: var(--accent-glow);
+}
+.active-page svg { fill: var(--red); stroke: var(--red); }
